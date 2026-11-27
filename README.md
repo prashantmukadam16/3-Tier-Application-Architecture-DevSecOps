@@ -635,3 +635,4 @@ If you found this project helpful:
 DevOps Engineer | Cloud | DevSecOps | AWS | Jenkins | Docker | Kubernetes | CI/CD | Automation | SonarQube |
 Trivy
 ---
+# 3-Tier-AI-Application-Architecture-DevSecOps
